@@ -36,7 +36,7 @@ This project demonstrates SQL concepts using an Online Bookstore database. It in
 
 ## 🖼️ Project Screenshot
 
-![SQL Project](SQL-Project-Screenshot.png)
+![SQL Project](Screenshot.png)
 
 ## 🚀 Key Business Questions Solved
 - Total books sold by genre
